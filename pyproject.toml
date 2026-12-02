@@ -1,0 +1,31 @@
+[project]
+name = "atpo-aad"
+version = "0.1.0"
+description = "Algorithm search and Algorithm Tree Policy Optimization with verl 0.4.1.x"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate",
+    "codetiming",
+    "datasets",
+    "dill",
+    "hydra-core",
+    "ipython",
+    "matplotlib",
+    "numpy",
+    "omegaconf",
+    "openai",
+    "packaging",
+    "pandas",
+    "peft",
+    "psutil",
+    "pybind11",
+    "requests",
+    "scipy",
+    "swanlab",
+    "tensorboard",
+    "tensordict",
+    "transformers>=4.55.4,<5.0",
+    "tree-sitter",
+    "tree-sitter-python",
+]

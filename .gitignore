@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local agent and IDE files
+.codex/
+.idea/
+.vscode
+
+# macOS metadata
+.DS_Store
+
+# Python cache files in any package directory
+**/__pycache__/
+*.pyc
+*.pyo
+
+**/_ignore*
+**/_personal*
+src_verl_080
+.python-version
+uv.lock
+_personal
